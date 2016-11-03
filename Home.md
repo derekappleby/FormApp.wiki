@@ -2,4 +2,4 @@
 
 FormApp doesn't do anything much of interest.
 
-[S](Structure)
+Read about the [Project Structure](Structure) here
